@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+
+# Environment files
+.env
+
+# Logs
+logs/
+*.log
+
+# Audio outputs
+audio/
+*.mp3
+
+# Build/coverage
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/

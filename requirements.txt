@@ -1,0 +1,6 @@
+pymongo>=4.7.2
+python-dotenv>=1.0.1
+gTTS>=2.5.3
+flask>=3.0.0
+pyttsx3>=2.90
+rapidfuzz>=3.9.6
